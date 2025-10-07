@@ -1,0 +1,58 @@
+*{
+margin: 0;
+padding: 0;
+ box-sizing: border-box;   
+}          
+
+div{
+background-color: darkolivegreen;
+padding: 20px;
+}
+
+header{
+background-color: pink;
+text-align: center;
+padding: 20px 0;
+font-size: 30px;
+color: palevioletred;
+text-transform: uppercase;
+}
+
+section{
+margin: 10px;
+}
+
+nav{
+background-color: aqua;
+width: 24%;
+height: 400px;
+font-size: 50px;
+text-align: center;
+color: rgb(26, 109, 81);
+padding: 290px;
+}
+
+.section-child{
+background-color: antiquewhite;
+display: inline-block;
+width: 50%;
+height: 500px;
+padding-top: 10px;
+text-align: center;
+font-size: 50%;
+color: fuchsia;
+margin:0 10px ;
+}
+
+articl{
+background-color: rgb(82, 23, 137);
+color: blueviolet;
+margin: 32px;
+height: 160px;
+}
+
+
+
+
+
+

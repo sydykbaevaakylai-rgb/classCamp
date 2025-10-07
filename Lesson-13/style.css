@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 
+ПСЕВДОКЛАССЫ И ПСЕВДОЭЛЕМЕНТЫ
+
+*/
+/* ПСЕВДОКЛАССЫ */
+
+/* 
+a:hover{
+    color: red;
+    font-size: 30px;
+    text-transform: lowercase;
+    text-decoration: none;
+}
+
+button:focus{
+background-color:yellow;
+color: red;
+padding: 20px;
+border: none;
+border-radius: 10px;
+font-size: 40px;
+}
+
+input:active{
+    background-color: magenta;
+    padding: 10px;
+}
+
+h2::before{
+    content: "Akylai, ";
+}
+
+h2::after{
+content: ", I miss you!";
+}
+
+p::first-letter{
+    color: red;
+    font-size: 40px;
+}
+
+p::first-line{
+    color: chartreuse;
+}
+
+p::selection{
+    background-color: aqua;
+    color: rgb(165, 42, 42);
+}
+
+input::placeholder{
+    color: yellow;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+
+ */

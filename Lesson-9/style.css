@@ -1,0 +1,88 @@
+/* 
+КАСКАДНОСТЬ
+1)inline
+2)internal
+3)external
+
+/*  
+Специфночость
+1)inline
+2)id
+3)class
+4)internal
+ 5)тег  */
+
+ .box{
+display: flex;
+background-color: blanchedalmond;
+padding: 20px;
+height: 500px;
+justify-content: center;
+justify-content: end;
+justify-content: space-between;
+justify-content: space-around;
+justify-content: space-evenly;
+align-items: center;
+align-items: start;
+align-items: end;
+flex-direction: column-reverse;
+flex-direction: column;
+flex-direction: row-reverse;
+flex-wrap: wrap;
+ }
+
+.item{
+border: 3px solid black;
+padding: 40px;
+height: fit-content;
+width: fit-content;
+}
+
+.item_1{
+    order: 3;
+    align-self: flex-end;
+}
+
+.item_2{
+ order: 2;
+align-self: center;
+}
+
+.item_3{
+order: 1;
+align-self: auto;
+}
+
+.box{
+display:flex;
+flex-wrap: wrap;
+gap: 10px;
+background-color: white;
+}
+
+img{
+height: 280px;
+width:280px ;
+border: 3px solid burlywood;
+box-shadow: 1px 3px 5px;
+}
+
+h4{
+    padding: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
